@@ -19,7 +19,7 @@
 
 <h4 align="center">some little pixel sprites I made!</h4>
 
-![img](https://files.catbox.moe/iwaw7t.png) ![gif](https://files.catbox.moe/k8pflq.gif) ![gif](https://files.catbox.moe/3st801.gif) ![gif](https://files.catbox.moe/cwwc2l.gif) ![gif](https://files.catbox.moe/2ukre3.gif) ![gif](https://files.catbox.moe/96gi1y.gif) ![gif](https://files.catbox.moe/vos91p.gif) ![gif](https://files.catbox.moe/1w8ck7.gif) ![gif](https://files.catbox.moe/fezxyz.gif) ![gif](https://files.catbox.moe/3b18y4.gif)
+<img src="https://files.catbox.moe/iwaw7t.png" width="120" alt="png"> <img src="https://files.catbox.moe/k8pflq.gif" width="120" alt="gif"> <img src="https://files.catbox.moe/3st801.gif" width="120" alt="gif"> <img src="https://files.catbox.moe/cwwc2l.gif" width="120" alt="gif"> <img src="https://files.catbox.moe/2ukre3.gif" width="120" alt="gif"> <img src="https://files.catbox.moe/96gi1y.gif" width="120" alt="gif"> <img src="https://files.catbox.moe/vos91p.gif" width="120" alt="gif"> <img src="https://files.catbox.moe/1w8ck7.gif" width="120" alt="gif"> <img src="https://files.catbox.moe/fezxyz.gif" width="120" alt="gif"> <img src="https://files.catbox.moe/3b18y4.gif" width="120" alt="gif">
 
 <h1 align="center"> Other artworks & random stuff </h1>
 

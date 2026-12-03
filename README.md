@@ -9,9 +9,9 @@
 
 <h1 align="center">Art Showcase!</h1>
 
-<h4 align="center"> wip of my oc yumi for tweening animation:3</h4>
+<h4 align="center"> My oc in Danganronpa V3 introduction showcase (guys she's canon trust) </h4>
 
-![img](https://files.catbox.moe/mw9d9a.png)
+![img](https://files.catbox.moe/0me48d.png)
 
 <h4 align="right">my persona and her alternative counterpart</h4>
 

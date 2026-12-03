@@ -4,6 +4,9 @@
   </a>
 </p>
 
+<h4 align="center"> <img src="https://files.catbox.moe/562kla.gif" width="120" alt="gif"> <img src="https://files.catbox.moe/vos91p.gif" width="120" alt="gif"> </h4>
+<h4 align="center"> gen(kazuya) and me:P </h4>
+
 <h1 align="center">Art Showcase!</h1>
 
 <h4 align="center"> wip of my oc yumi for tweening animation:3</h4>

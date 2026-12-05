@@ -32,4 +32,4 @@
 ![img](https://files.catbox.moe/e4t70u.jpg)
 
 ![img](https://files.catbox.moe/6t638m.jpg)
-[@SINFULPERISH/felix](https://github.com/SINFULPERISH) and I being silly
+[felix](https://github.com/SINFULPERISH) and I being silly

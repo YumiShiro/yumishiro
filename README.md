@@ -4,6 +4,10 @@
   </a>
 </p>
 
+<h1 align="center"> quote of the year by gen </h1>
+
+![img](https://files.catbox.moe/zoyvso.jpg)
+
 <h4 align="center"> <img src="https://files.catbox.moe/562kla.gif" width="120" alt="gif"> <img src="https://files.catbox.moe/vos91p.gif" width="120" alt="gif"> </h4>
 <h4 align="center"> kazuya and yumi !! (gen & me lwk) </h4>
 

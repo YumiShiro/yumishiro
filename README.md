@@ -8,7 +8,7 @@
 
 ![img](https://files.catbox.moe/zoyvso.jpg)
 
-<img src="https://files.catbox.moe/1osm1c.jpg" width="380" alt="img"> <img src="https://files.catbox.moe/8tmm8e.jpg" width="420" alt="img">
+<img src="https://files.catbox.moe/1osm1c.jpg" width="420" alt="img"> <img src="https://files.catbox.moe/8tmm8e.jpg" width="420" alt="img">
 
 <h4 align="center"> <img src="https://files.catbox.moe/562kla.gif" width="120" alt="gif"> <img src="https://files.catbox.moe/vos91p.gif" width="120" alt="gif"> </h4>
 <h4 align="center"> kazuya and yumi !! (gen & me lwk) </h4>

@@ -4,6 +4,9 @@
   </a>
 </p>
 
+<h4 align="center"> <img src="https://files.catbox.moe/i0dmnl.png" width="200" alt="img"> </h4>
+<h2 align="center"> AkuYumi supremacy🖤🤍 </h4>
+
 <img src="https://files.catbox.moe/3wx66f.jpg" width="300" alt="img"> <img src="https://files.catbox.moe/c025nc.jpg" width="250" alt="img">
 
 [@heven](https://github.com/WindblumeofDivinity) [@gen](https://github.com/GenkiZenkai) STOPPP THISSSSS😭😭😭😭

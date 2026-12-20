@@ -4,6 +4,10 @@
   </a>
 </p>
 
+<img src="https://files.catbox.moe/3wx66f.jpg" width="400" alt="img"> <img src="https://files.catbox.moe/c025nc.jpg" width="300" alt="img">
+
+[@heven](https://github.com/WindblumeofDivinity) [@gen](https://github.com/GenkiZenkai) STOPPP THISSSSS😭😭😭😭
+
 <h1 align="center"> quote of the year by gen </h1>
 
 ![img](https://files.catbox.moe/zoyvso.jpg)

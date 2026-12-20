@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<img src="https://files.catbox.moe/3wx66f.jpg" width="300" alt="img"> <img src="https://files.catbox.moe/c025nc.jpg" width="200" alt="img">
+<img src="https://files.catbox.moe/3wx66f.jpg" width="300" alt="img"> <img src="https://files.catbox.moe/c025nc.jpg" width="250" alt="img">
 
 [@heven](https://github.com/WindblumeofDivinity) [@gen](https://github.com/GenkiZenkai) STOPPP THISSSSS😭😭😭😭
 

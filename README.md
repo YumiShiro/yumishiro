@@ -7,6 +7,9 @@
 <h4 align="center"> <img src="https://files.catbox.moe/r6ldab.png" width="300" alt="img"> </h4>
 <h2 align="center"> AkuYumi supremacy🖤🤍 </h4>
 
+<h4 align="center"> drawing of these two in bsd manga style </h4>
+<img src="https://files.catbox.moe/jkgepc.png" width="1200" alt="img">
+
 <img src="https://files.catbox.moe/3wx66f.jpg" width="300" alt="img"> <img src="https://files.catbox.moe/c025nc.jpg" width="250" alt="img">
 
 [@heven](https://github.com/WindblumeofDivinity) [@gen](https://github.com/GenkiZenkai) STOPPP THISSSSS😭😭😭😭

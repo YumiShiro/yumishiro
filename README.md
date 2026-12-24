@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h4 align="center"> <img src="https://files.catbox.moe/r6ldab.png" width="300" alt="img"> </h4>
+<h4 align="center"> <img src="https://files.catbox.moe/2k5i66.png" width="300" alt="img"> </h4>
 <h2 align="center"> AkuYumi supremacy🖤🤍 </h4>
 
 <h4 align="center"> drawing of these two in bsd manga style </h4>
